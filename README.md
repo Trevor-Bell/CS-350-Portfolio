@@ -12,13 +12,11 @@ I did particularly well at integrating multiple hardware and software components
 
 The use of state machines was especially valuable. The thermostat has three primary operating states: off, heat, and cool. This provides a structured way to manage the system's behavior and makes the program easier to reason about than relying on a large collection of conditional statements. I also used state management for temperature scale selection in the temperature sensor integration.
 
-Another area I did well was organizing hardware functionality into reusable components. For example, the `ManagedDisplay` class encapsulates the setup, clearing, updating, and cleanup of the LCD display. This makes the display functionality easier to reuse and keeps some of the hardware-specific implementation details separated from the rest of the application.
-
 ## Where I Could Improve
 
 One area I could improve is the overall organization and modularity of the final thermostat application. Although the program successfully combines many different components, several responsibilities are still contained within a single Python file. A larger application would benefit from separating the display, temperature sensor, thermostat state management, hardware controls, and serial communication into separate modules or classes.
 
-I could also improve error handling and configuration management. Hardware-specific settings such as GPIO pins, the serial port, and the baud rate are defined directly in the source code. Moving these settings into a configuration section or separate configuration file would make the application easier to adapt to different hardware setups.
+I could also improve error handling and configuration management. Hardware-specific settings such as GPIO pins and the serial port are defined directly in the source code. Moving these settings into a configuration section or separate configuration file would make the application easier to adapt to different hardware setups.
 
 Testing could also be improved. Much of the testing in the project was performed with the physical Raspberry Pi and connected components. In a future project, I would like to create more unit tests and simulated hardware interfaces so that more of the application's logic could be tested without requiring the physical hardware.
 
@@ -40,7 +38,7 @@ Another transferable skill is troubleshooting. Hardware projects require identif
 
 ## Maintainability, Readability, and Adaptability
 
-I worked to make the project maintainable by using descriptive variable and method names, comments, and logical separation of functionality. The project code includes comments explaining the purpose of hardware components, configuration settings, state-machine behavior, and important sections of the application. The `ManagedDisplay` class is an example of separating reusable functionality from the main application logic.
+I worked to make the project maintainable by using descriptive variable and method names, comments, and logical separation of functionality. The project code includes comments explaining the purpose of hardware components, configuration settings, state-machine behavior, and important sections of the application.
 
 The use of state machines also contributes to readability because the possible thermostat states and transitions are explicitly represented. This makes it easier to understand how the thermostat should respond to user input and temperature conditions.
 
